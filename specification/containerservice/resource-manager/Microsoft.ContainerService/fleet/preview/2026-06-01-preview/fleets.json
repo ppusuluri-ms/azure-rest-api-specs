@@ -853,7 +853,7 @@
             }
           },
           "204": {
-            "description": "Azure operation completed successfully."
+            "description": "Azure operation completed successfully. No response body is returned because no update run was created, for example when no updates are available or all clusters are already up-to-date."
           },
           "default": {
             "description": "An unexpected error response.",
